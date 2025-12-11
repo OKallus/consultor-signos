@@ -10,7 +10,7 @@ O sistema utiliza um arquivo XML contendo o intervalo de datas e a descrição d
 O projeto possui uma interface construída com HTML + Bootstrap, oferecendo uma experiência limpa, moderna e responsiva.
 
 🧠 Como Funciona
-
+---
 1. O usuário informa a data de nascimento em um formulário.
 2. O backend em PHP converte essa data e compara com os intervalos definidos no arquivo signos.xml.
 3. O sistema identifica o signo correspondente, trata exceções como faixas que cruzam anos diferentes e exibe:
@@ -20,14 +20,14 @@ O projeto possui uma interface construída com HTML + Bootstrap, oferecendo uma 
 Caso a data não esteja dentro de nenhuma faixa válida, o sistema retorna uma mensagem de erro amigável.
 
 🧰 Tecnologias Utilizadas
-
-PHP
-HTML5
-Bootstrap 5
-XML (para armazenamento dos signos)
+---
+1. PHP
+2. HTML5
+3. Bootstrap 5
+4. XML (para armazenamento dos signos)
 
 🎯 Objetivo
-
+---
 Demonstrar de forma simples como trabalhar com:
 
 ✔ Manipulação de datas no PHP
