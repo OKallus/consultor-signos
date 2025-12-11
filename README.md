@@ -16,7 +16,7 @@ O projeto possui uma interface construída com HTML + Bootstrap, oferecendo uma 
 3. O sistema identifica o signo correspondente, trata exceções como faixas que cruzam anos diferentes e exibe:
     Nome do signo
     Descrição armazenada no XML.
-    
+
 Caso a data não esteja dentro de nenhuma faixa válida, o sistema retorna uma mensagem de erro amigável.
 
 🧰 Tecnologias Utilizadas
@@ -30,6 +30,9 @@ XML (para armazenamento dos signos)
 
 Demonstrar de forma simples como trabalhar com:
 ✔ Manipulação de datas no PHP
+
 ✔ Leitura de arquivos XML
+
 ✔ Estruturação de componentes reaproveitáveis
+
 ✔ Interface responsiva com Bootstrap
