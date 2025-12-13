@@ -1,8 +1,0 @@
-# Forçar PHP
-*.php linguist-language=PHP linguist-detectable=true
-
-# Forçar CSS
-*.css linguist-language=CSS linguist-detectable=true
-
-# Ignorar Hack
-*.hack linguist-detectable=false
