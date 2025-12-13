@@ -1,0 +1,5 @@
+*.php linguist-language=PHP linguist-detectable=true
+*.xml linguist-language=XML linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true
+
+*.hack linguist-language=PHP
