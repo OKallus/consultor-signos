@@ -1,9 +1,6 @@
 # Forçar PHP
 *.php linguist-language=PHP linguist-detectable=true
 
-
-*.xml linguist-language=XML linguist-detectable=true
-
 # Forçar CSS
 *.css linguist-language=CSS linguist-detectable=true
 
