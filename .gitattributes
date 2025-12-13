@@ -1,5 +1,11 @@
+# Forçar PHP
 *.php linguist-language=PHP linguist-detectable=true
+
+# Forçar XML
 *.xml linguist-language=XML linguist-detectable=true
+
+# Forçar CSS
 *.css linguist-language=CSS linguist-detectable=true
 
-*.hack linguist-language=PHP
+# Ignorar Hack
+*.hack linguist-detectable=false
